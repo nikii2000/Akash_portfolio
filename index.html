@@ -448,17 +448,17 @@
   ::-webkit-scrollbar-track { background: var(--bg); }
   ::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 2px; }
 
-  @media(max-width:900px) {
+ @media(max-width:900px) {
     nav { padding: 20px 24px; }
     .nav-links { gap: 20px; }
-    .hero { grid-template-columns: 1fr; padding: 100px 24px 60px; }
-    .hero-right { display: none; }
+    /* Updated hero to stack nicely */
+    .hero { grid-template-columns: 1fr; padding: 100px 24px 60px; gap: 40px; }
     .work-section, .about-section, .services-section, .clients-section-full, .testimonial-section, .contact-section { padding: 60px 24px; }
     .work-grid { grid-template-columns: 1fr; }
     .work-item.featured { grid-column: span 1; }
     .work-item.featured .work-thumb { aspect-ratio: 16/9; }
-    .about-section { grid-template-columns: 1fr; }
-    .about-photo-col { display: none; }
+    /* Updated about section to stack nicely */
+    .about-section { grid-template-columns: 1fr; gap: 40px; }
     .services-grid { grid-template-columns: 1fr; }
     .clients-logos { grid-template-columns: repeat(3,1fr); }
     .testimonial-inner { grid-template-columns: 1fr; }
